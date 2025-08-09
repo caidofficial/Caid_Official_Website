@@ -249,7 +249,7 @@ const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) 
             /> */}
             <div className="footer-text">
               <span className="footer-name">CAID</span>
-              <span className="footer-tagline">Content Authenticity Initiative</span>
+              <span className="footer-tagline">Critical AI Detection</span>
             </div>
           </div>
           
