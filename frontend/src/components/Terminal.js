@@ -311,7 +311,7 @@ const Terminal = () => {
       <div className="terminal-header">
         <div className="terminal-logo">
           <img src="https://customer-assets.emergentagent.com/job_deepfake-guard-1/artifacts/gnpp68oo_caid.jpg" alt="CAID Logo" className="logo-image" />
-          CAID // CONTENT AUTHENTICITY INITIATIVE
+          CAID -- CRITICAL AI DETECTION
         </div>
         {showWebsite && (
           <div className="website-mode-indicator">

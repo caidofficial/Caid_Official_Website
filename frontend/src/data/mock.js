@@ -7,7 +7,7 @@ export const mockData = {
   },
   
   about: {
-    name: "CAID - Content Authenticity Initiative for Detection",
+    name: "CAID -- Critical AI detection",
     mission: "A deep-tech initiative solving the $5.7T synthetic media problem by 2030.",
     description: "Our mission: Distinguish real from synthetic media with precision.",
     urgency: "The problem is critical. The market is massive. The action is now."
@@ -60,7 +60,7 @@ export const mockData = {
   },
   
   contact: {
-    email: "[PLACEHOLDER - team@caid.io]",
+    email: "[PLACEHOLDER - thecaidofficial@gmail.com]",
     demo: "[PLACEHOLDER - Schedule demo video call]",
     pitch: "[PLACEHOLDER - Request pitch deck]"
   },

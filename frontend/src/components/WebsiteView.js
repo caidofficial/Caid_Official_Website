@@ -84,10 +84,10 @@ const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) 
             <div className="stat-number">90%</div>
             <div className="stat-label">Detection Accuracy Target</div>
           </div>
-          <div className="stat-card">
+          {/* <div className="stat-card">
             <div className="stat-number">1M+</div>
             <div className="stat-label">Media Files Analyzed</div>
-          </div>
+          </div> */}
         </div>
 
         <div className="features-grid">
@@ -242,11 +242,11 @@ const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) 
       <footer className="website-footer">
         <div className="footer-content">
           <div className="footer-logo">
-            <img 
+            {/* <img 
               src="https://customer-assets.emergentagent.com/job_deepfake-guard-1/artifacts/gnpp68oo_caid.jpg" 
               alt="CAID Logo" 
               className="footer-logo-image"
-            />
+            /> */}
             <div className="footer-text">
               <span className="footer-name">CAID</span>
               <span className="footer-tagline">Content Authenticity Initiative</span>
