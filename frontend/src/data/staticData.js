@@ -37,7 +37,7 @@ export const team = {
       focus: "Vision, Strategy, Business Development",
       bio: "Seven years of experience in Software Industry.",
       linkedin: "https://www.linkedin.com/in/sriramsaiteja/",
-      image: ""
+      image: "images/ceo.jpg"
     },
     {
       id: "f2",
@@ -46,7 +46,7 @@ export const team = {
       focus: "Technology, R&D, Product Development",
       bio: "Masters Student at University of Gottingen.",
       linkedin: "https://www.linkedin.com/in/nallani-sunil-kumar-67227a243/",
-      image: ""
+      image: "images/prof photo.jpg"
     }
   ]
 };
