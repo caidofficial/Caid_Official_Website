@@ -58,7 +58,6 @@ const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) 
           </div>
           <div className="hero-visual">
             <div className="detection-demo">
-              <div className="scan-lines"></div>
               <div className="detection-result">
                 <img 
                     src="/images/sh.png" 
