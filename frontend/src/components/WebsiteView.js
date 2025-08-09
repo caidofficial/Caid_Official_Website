@@ -60,8 +60,11 @@ const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) 
             <div className="detection-demo">
               <div className="scan-lines"></div>
               <div className="detection-result">
-                <Shield className="shield-icon" />
-                <span>AUTHENTIC</span>
+                <img 
+                    src="D:\caid_mod\frontend\public\images\sh.png" 
+                    alt="Authentic Badge" 
+                    className="authentic-image" 
+                  />
               </div>
             </div>
           </div>
