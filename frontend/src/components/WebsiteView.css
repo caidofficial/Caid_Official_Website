@@ -552,7 +552,7 @@
 .form-group select:focus,
 .form-group textarea:focus {
   outline: none;
-  border-color: #00FFFF;
+  border-color: #002c2c;
 }
 
 .submit-btn {

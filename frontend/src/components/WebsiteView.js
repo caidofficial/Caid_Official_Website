@@ -84,10 +84,10 @@ const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) 
             <div className="stat-number">90%</div>
             <div className="stat-label">Detection Accuracy Target</div>
           </div>
-          {/* <div className="stat-card">
-            <div className="stat-number">1M+</div>
-            <div className="stat-label">Media Files Analyzed</div>
-          </div> */}
+          { <div className="stat-card">
+            <div className="stat-number">+3,000%</div>
+            <div className="stat-label">Increase in Deepfake Fraud Attempts every year</div>
+          </div>}
         </div>
 
         <div className="features-grid">
