@@ -600,6 +600,12 @@
   background: rgba(255, 255, 255, 0.15);
 }
 
+.form-group select option {
+  background-color: #e0e0e0;
+  color: #000;
+}
+
+
 .submit-btn {
   background: #02c7d9;
   color: white;
