@@ -582,7 +582,7 @@
   background: rgba(255, 255, 255, 0.1); /* Transparent white */
   border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle border */
   border-radius: 4px;
-  color: white; /* Text inside input is white */
+  color: rgb(0, 19, 18); /* Text inside input is white */
   font-family: inherit;
   font-size: 14px;
 }
@@ -596,12 +596,12 @@
 .form-group select:focus,
 .form-group textarea:focus {
   outline: none;
-  border-color: #007BFF; /* Blue focus outline */
+  border-color: #06eaea; /* Blue focus outline */
   background: rgba(255, 255, 255, 0.15);
 }
 
 .submit-btn {
-  background: #007BFF;
+  background: #01d2e5;
   color: white;
   border: none;
   padding: 12px;
@@ -613,7 +613,7 @@
 }
 
 .submit-btn:hover {
-  background: #0056b3;
+  background: #00d9dd;
 }
 
 
