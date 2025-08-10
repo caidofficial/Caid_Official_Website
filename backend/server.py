@@ -25,7 +25,7 @@ async def root():
 # --- THIS IS THE CORRECTED SECTION ---
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3006"],  # This was changed from ["*"]
+    allow_origins=["http://localhost:3008"],  # This was changed from ["*"]
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
