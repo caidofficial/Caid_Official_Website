@@ -3,7 +3,8 @@ import { Shield, Zap, Users, Target, Mail, Linkedin, Terminal as TerminalIcon } 
 import './WebsiteView.css';
 import { inquiriesAPI } from '../services/api';
 
-
+const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) => {
+  const [terminalInput, setTerminalInput] = useState('');
 
 const [formData, setFormData] = useState({
     name: '',
@@ -44,10 +45,6 @@ const [formData, setFormData] = useState({
       setFormMessage('An error occurred. Please try again.');
     }
   };
-
-
-const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) => {
-  const [terminalInput, setTerminalInput] = useState('');
 
   const handleTerminalSubmit = (e) => {
     e.preventDefault();
@@ -318,14 +315,6 @@ const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) 
 };
 
 export default WebsiteView;
-
-
-
-
-
-
-
-
 
 
 
