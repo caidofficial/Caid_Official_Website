@@ -1,6 +1,50 @@
 import React, { useState } from 'react';
 import { Shield, Zap, Users, Target, Mail, Linkedin, Terminal as TerminalIcon } from 'lucide-react';
 import './WebsiteView.css';
+import { inquiriesAPI } from '../services/api';
+
+
+
+const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    company: '',
+    inquiry_type: '',
+    message: ''
+  });
+  const [formMessage, setFormMessage] = useState('');
+
+  const handleInputChange = (e) => {
+    const { name, value } = e.target;
+    setFormData(prev => ({ ...prev, [name]: value }));
+  };
+
+  const handleInquirySubmit = async (e) => {
+    e.preventDefault(); // Prevents page reload
+    setFormMessage('Submitting...');
+
+    try {
+      // IMPORTANT: Replace with your actual backend URL
+      const response = await fetch('http://localhost:8000/api/inquiries', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData)
+      });
+
+      const result = await response.json();
+
+      if (response.ok) {
+        setFormMessage('Success! Your inquiry has been submitted.');
+        setFormData({ name: '', email: '', company: '', inquiry_type: '', message: '' }); // Clear form
+      } else {
+        setFormMessage(`Error: ${result.detail || 'Failed to submit.'}`);
+      }
+    } catch (error) {
+      console.error('Submission error:', error);
+      setFormMessage('An error occurred. Please try again.');
+    }
+  };
+
 
 const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) => {
   const [terminalInput, setTerminalInput] = useState('');
@@ -211,18 +255,18 @@ const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) 
           
           <div className="contact-form">
             <h3>Get in Touch</h3>
-            <form className="investment-form">
+            <form className="investment-form" onSubmit={handleInquirySubmit}>
               <div className="form-group">
-                <input type="text" placeholder="Your Name" required />
+                <input type="text" name="name" placeholder="Your Name" value={formData.name} onChange={handleInputChange} required />
               </div>
               <div className="form-group">
-                <input type="email" placeholder="Email Address" required />
+                <input type="email" name="email" placeholder="Email Address" value={formData.email} onChange={handleInputChange} required />
               </div>
               <div className="form-group">
-                <input type="text" placeholder="Company/Organization" />
+                <input type="text" name="company" placeholder="Company/Organization" value={formData.company} onChange={handleInputChange} />
               </div>
               <div className="form-group">
-                <select required>
+                <select name="inquiry_type" value={formData.inquiry_type} onChange={handleInputChange} required>
                   <option value="">Inquiry Type</option>
                   <option value="funding">Seed Funding</option>
                   <option value="demo">Product Demo</option>
@@ -230,11 +274,12 @@ const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) 
                 </select>
               </div>
               <div className="form-group">
-                <textarea placeholder="Tell us about your interest in CAID..." rows="4" required></textarea>
+                <textarea name="message" placeholder="Tell us about your interest in CAID..." rows="4" value={formData.message} onChange={handleInputChange} required></textarea>
               </div>
               <button type="submit" className="submit-btn">
                 Submit Inquiry
               </button>
+              {formMessage && <p className="form-status-message">{formMessage}</p>}
             </form>
           </div>
         </div>
@@ -273,3 +318,16 @@ const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) 
 };
 
 export default WebsiteView;
+
+
+
+
+
+
+
+
+
+
+
+
+
