@@ -36,8 +36,8 @@ export const team = {
       role: "CEO, Founder",
       focus: "Vision, Strategy, Business Development",
       bio: "Seven years of experience in Software Industry.",
-      linkedin: "https://www.linkedin.com/in/sriramsaiteja/",
-      image: "images/ceo.jpg"
+      linkedin: "",
+      image: ""
     },
     {
       id: "f2",
@@ -45,8 +45,8 @@ export const team = {
       role: "CTO, Co-founder",
       focus: "Technology, R&D, Product Development",
       bio: "Masters Student at University of Gottingen.",
-      linkedin: "https://www.linkedin.com/in/nallani-sunil-kumar-67227a243/",
-      image: "images/prof photo.jpg"
+      linkedin: "",
+      image: ""
     }
   ]
 };
