@@ -556,15 +556,15 @@
 
 
 .contact-form {
-  background: #ffffff; /* White background for the whole form */
+  background: black; /* Matches homepage */
   padding: 24px;
   border-radius: 8px;
-  border: 1px solid #ddd; /* Light border */
+  border: 1px solid rgba(234, 234, 234, 0.1);
 }
 
 .contact-form h3 {
   margin-bottom: 20px;
-  color: #000; /* Black text for better contrast */
+  color: white; /* Heading stays bright */
   font-size: 18px;
 }
 
@@ -579,25 +579,30 @@
 .form-group textarea {
   width: 100%;
   padding: 10px;
-  background: #ffffff; /* White background inside inputs */
-  border: 1px solid #ccc; /* Light gray border */
+  background: rgba(255, 255, 255, 0.1); /* Transparent white */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle border */
   border-radius: 4px;
-  color: #000; /* Black text */
+  color: white; /* Text inside input is white */
   font-family: inherit;
   font-size: 14px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: rgba(255, 255, 255, 0.6); /* Light placeholder text */
 }
 
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
   outline: none;
-  border-color: #007BFF; /* Blue border on focus */
-  background: #fff;
+  border-color: #007BFF; /* Blue focus outline */
+  background: rgba(255, 255, 255, 0.15);
 }
 
 .submit-btn {
-  background: #007BFF; /* Clean blue */
-  color: #fff; /* White text */
+  background: #007BFF;
+  color: white;
   border: none;
   padding: 12px;
   border-radius: 4px;
@@ -608,8 +613,9 @@
 }
 
 .submit-btn:hover {
-  background: #0056b3; /* Darker blue on hover */
+  background: #0056b3;
 }
+
 
 
 
@@ -630,7 +636,7 @@
 .submit-btn:hover {
   transform: translateY(-2px);
 } */
- 
+
 
 /* Footer */
 .website-footer {
