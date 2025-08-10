@@ -16,14 +16,17 @@ app = FastAPI(title="CAID Terminal Backend", version="1.0")
 app.include_router(router)
 
 # Health check endpoint
+
+
 @app.get("/")
 async def root():
     return {"message": "CAID Terminal Backend v1.0", "status": "operational"}
 
+# --- THIS IS THE CORRECTED SECTION ---
 app.add_middleware(
     CORSMiddleware,
+    allow_origins=["http://localhost:3006"],  # This was changed from ["*"]
     allow_credentials=True,
-    allow_origins=["*"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
