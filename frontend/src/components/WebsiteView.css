@@ -582,7 +582,7 @@
   background: rgba(255, 255, 255, 0.1); /* Transparent white */
   border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle border */
   border-radius: 4px;
-  color: rgb(0, 19, 18); /* Text inside input is white */
+  color: rgba(255, 255, 255, 0.1); /* Text inside input is white */
   font-family: inherit;
   font-size: 14px;
 }
