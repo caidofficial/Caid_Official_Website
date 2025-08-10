@@ -264,7 +264,7 @@ const WebsiteView = ({ companyData, roadmapData, teamData, onTerminalCommand }) 
         </div>
         
         <div className="footer-bottom">
-          <p>&copy; 2025 CAID. Fighting synthetic media with advanced detection technology.</p>
+          <p>&copy; 2025 CAID. Fighting synthetic media with advanced detection technology.</p> <br> Banglore, Karnataka, India</br>
         </div>
       </footer>
     </div>
