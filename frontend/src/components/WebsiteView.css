@@ -582,7 +582,7 @@
   background: rgba(255, 255, 255, 0.1); /* Transparent white */
   border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle border */
   border-radius: 4px;
-  color: rgba(255, 255, 255, 0.1); /* Text inside input is white */
+  color: white; /* Text inside input is white */
   font-family: inherit;
   font-size: 14px;
 }
@@ -601,7 +601,7 @@
 }
 
 .submit-btn {
-  background: #01d2e5;
+  background: #02c7d9;
   color: white;
   border: none;
   padding: 12px;
@@ -613,7 +613,7 @@
 }
 
 .submit-btn:hover {
-  background: #00d9dd;
+  background: #00aab3;
 }
 
 

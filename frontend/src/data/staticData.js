@@ -21,8 +21,22 @@ export const roadmap = {
     {
       id: 2,
       target: "Q1/Q2 2026",
-      product: "Automated Detection Engine v1.0",
-      function: "An advanced algorithm for automatic synthetic media detection, powered by extensive R&D",
+      product: "Automated Image Detection System v1.0",
+      function: "An advanced algorithm for automatic synthetic image detection, powered by extensive R&D. Research and implementation will commence once adequate funding is secured.",
+      status: "R&D Phase"
+    },
+     {
+      id: 3,
+      target: "",
+      product: "Automated Audio Detection System v2.0",
+      function: "Enhanced detection capabilities focusing on advanced audio analysis to identify synthetic or manipulated sound content with high precision. Development will begin after funding is secured and R&D is completed.",
+      status: "R&D Phase"
+    },
+     {
+      id: 4,
+      target: "",
+      product: "Automated Video Detection System v3.0",
+      function: "Comprehensive detection upgrade incorporating robust video analysis to identify deepfakes and other synthetic visual manipulations. Work will proceed once funding is obtained and R&D milestones are achieved.",
       status: "R&D Phase"
     },
   ]
