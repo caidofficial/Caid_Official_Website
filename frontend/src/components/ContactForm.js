@@ -61,7 +61,7 @@ const handleSubmit = async (e) => {
   setIsSubmitting(true);
 
   try {
-    const scriptURL = "https://script.google.com/macros/s/AKfycbynbBEusmFpbxHU-nv0EK18Ld24KYe--ynugDCOIZRgmu40022YePiq8PMQa9Ic97cfuA/exec";
+    const scriptURL = "https://script.google.com/macros/s/AKfycbzE6mMQV_JxMj-FhO975NzRLgEviTY8X86MUS_AoiAVDSUGN8fVRFeMQo4nCN_7AiksaA/exec";
 
     const formBody = new URLSearchParams();
     formBody.append("name", formData.name);
