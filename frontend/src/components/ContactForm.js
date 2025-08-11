@@ -50,56 +50,54 @@ const ContactForm = ({ onSubmitSuccess, onSubmitError }) => {
     }
   };
 
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    
-    if (!validateForm()) {
-      return;
-    }
-    
-    setIsSubmitting(true);
-    
-   try {
-  const scriptURL = "https://script.google.com/macros/s/AKfycbx-4E3CUaSb_d91iCM_CLWRztuySobt1ny7VAPMULjjwjpiT8BzJ4iiIC8Nq4kpA71WBA/exec ";
 
-  const response = await fetch(scriptURL, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify({
-      name: formData.name,
-      email: formData.email,
-      company: formData.company,
-      inquiry_type: formData.inquiry_type,
-      message: formData.message,
-      token: "caid_inquiry_contact_form_website_detail-2025" // must match SECRET in Apps Script
-    })
-  });
+const handleSubmit = async (e) => {
+  e.preventDefault();
 
-  const result = await response.json();
-  console.log(result);
-
-  if (result.success) {
-    onSubmitSuccess({ status: 'ok' });
-    setFormData({
-      name: '',
-      email: '',
-      company: '',
-      message: '',
-      inquiry_type: 'funding'
-    });
-  } else {
-    onSubmitError(result.error || 'Unknown error');
+  if (!validateForm()) {
+    return;
   }
 
-} catch (error) {
-  console.error(error);
-  onSubmitError(error);
-} finally {
-  setIsSubmitting(false);
-}
+  setIsSubmitting(true);
 
+  try {
+    const scriptURL = "https://script.google.com/macros/s/AKfycbynbBEusmFpbxHU-nv0EK18Ld24KYe--ynugDCOIZRgmu40022YePiq8PMQa9Ic97cfuA/exec";
+
+    const formBody = new URLSearchParams();
+    formBody.append("name", formData.name);
+    formBody.append("email", formData.email);
+    formBody.append("company", formData.company);
+    formBody.append("inquiry_type", formData.inquiry_type);
+    formBody.append("message", formData.message);
+    formBody.append("token", "caid_inquiry_contact_form_website_detail-2025");
+
+    const response = await fetch(scriptURL, {
+      method: 'POST',
+      body: formBody
+    });
+
+    const result = await response.json();
+    console.log(result);
+
+    if (result.success) {
+      onSubmitSuccess({ status: 'ok' });
+      setFormData({
+        name: '',
+        email: '',
+        company: '',
+        message: '',
+        inquiry_type: 'funding'
+      });
+    } else {
+      onSubmitError(result.error || 'Unknown error');
+    }
+
+  } catch (error) {
+    console.error(error);
+    onSubmitError(error);
+  } finally {
+    setIsSubmitting(false);
+  }
 
   };
 
