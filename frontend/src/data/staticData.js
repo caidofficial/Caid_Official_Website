@@ -42,6 +42,45 @@ export const roadmap = {
   ]
 };
 
+
+export const solutions = {
+  tailoredFor: [
+    {
+      id: 1,
+      title: "Government Agencies",
+      description: "Specialized plugins and dedicated cloud servers with application instances for government agencies for increased privacy and security in detecting synthetic media in government applications, EHR, processes, law enforcement offices etc."
+    },
+    {
+      id: 2,
+      title: "Immigration Authorities",
+      description: "Dedicated and specially fine-tuned algorithmic implementations for detecting immigration fraud in terms of deepfake identities, digital signatures and other synthetic media."
+    },
+    {
+      id: 3,
+      title: "Corporate Offices",
+      description: "Fast and efficient implementations for corporate offices to rapidly detect any biometric fraud using deepfake image identities, voice and video authentication systems suited for various scenarios like, important meetings, presentations, interviews, any kind of proposals, etc."
+    },
+    {
+      id: 4,
+      title: "Individual Use",
+      description: "Any individuals who care – actually must, in a rapidly evolving AI era, can have a pocket friendly mobile app, a browser plugin or for that matter, just a little app on your laptop/desktop."
+    },
+    {
+      id: 5,
+      title: "Enterprise Solutions",
+      description: "Any enterprise that likes a custom setup can opt/request for a specialized implementation."
+    },
+    {
+      id: 6,
+      title: "Completely Custom",
+      description: "We will also undertake any completely custom implementations that you might require in combating the problem of Synthetic Media abuse."
+    }
+  ]
+};
+
+
+
+
 export const team = {
   founders: [
     {
@@ -65,4 +104,4 @@ export const team = {
   ]
 };
 
-export default { company, roadmap, team };
+export default { company, roadmap, solutions, team };

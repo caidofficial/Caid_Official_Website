@@ -1,25 +1,28 @@
 import React, { useState, useEffect } from 'react';
-import { companyAPI, roadmapAPI, teamAPI } from '../services/api';
+import { companyAPI, roadmapAPI, solutionsAPI, teamAPI } from '../services/api';
 import { ChevronDown, Shield, Zap, Users, Target, Mail, Github, Linkedin, Terminal as TerminalIcon } from 'lucide-react';
 import './LandingPage.css';
 
 const LandingPage = ({ onEnterTerminal }) => {
   const [companyData, setCompanyData] = useState(null);
   const [roadmapData, setRoadmapData] = useState(null);
+  const [solutionsData, setSolutionsData] = useState(null);
   const [teamData, setTeamData] = useState(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const loadData = async () => {
       try {
-        const [company, roadmap, team] = await Promise.all([
+        const [company, roadmap, solutions, team] = await Promise.all([
           companyAPI.getInfo(),
           roadmapAPI.getMilestones(),
+          solutionsAPI.getSolutions(),
           teamAPI.getMembers()
         ]);
         
         setCompanyData(company);
         setRoadmapData(roadmap);
+        setSolutionsData(solutions);
         setTeamData(team);
       } catch (error) {
         console.error('Error loading data:', error);
@@ -182,6 +185,36 @@ const LandingPage = ({ onEnterTerminal }) => {
           </div>
         </div>
       </section>
+
+
+            {/* Solutions Section */}
+
+      <section id="solutions" className="solutions">
+        <div className="container">
+          <div className="section-header">
+            <h2>Our Solutions</h2>
+            <p>Our Solutions will be tailored for:</p>
+          </div>
+
+          <div className="timeline">
+            {solutionsData?.tailoredFor?.map((item, index) => (
+              <div key={item.id} className={`timeline-item ${index % 2 === 0 ? 'left' : 'right'}`}>
+                <div className="timeline-content">
+                  <div className="timeline-badge">
+                    <Shield size={20} />
+                  </div>
+                  <div className="timeline-card">
+                    <h3>{item.title}</h3>
+                    <p>{item.description}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+
 
       {/* Team Section */}
       <section id="team" className="team">

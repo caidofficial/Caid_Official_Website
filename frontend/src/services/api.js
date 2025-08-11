@@ -73,6 +73,26 @@ export const roadmapAPI = {
 }
 };
 
+
+export const solutionsAPI = {
+  getSolutions: async () => {
+    if (!BACKEND_URL) {
+      // No backend configured — return static fallback data
+      return Promise.resolve(staticData.solutions);
+    }
+    try {
+      const response = await api.get('/solutions');
+      return response.data;
+    } catch (error) {
+      console.error('Error fetching solutionsAPI getSolutions:', error);
+      // fallback to static data
+      return staticData.solutions;
+    }
+  }
+};
+
+
+
 // Team API
 export const teamAPI = {
   getMembers: async () => {
