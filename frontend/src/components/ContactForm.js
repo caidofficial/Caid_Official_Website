@@ -60,22 +60,38 @@ const ContactForm = ({ onSubmitSuccess, onSubmitError }) => {
     setIsSubmitting(true);
     
     try {
-      const response = await inquiriesAPI.create(formData);
-      onSubmitSuccess(response);
-      
-      // Reset form
-      setFormData({
-        name: '',
-        email: '',
-        company: '',
-        message: '',
-        inquiry_type: 'funding'
-      });
-    } catch (error) {
-      onSubmitError(error);
-    } finally {
-      setIsSubmitting(false);
-    }
+  const scriptURL = "https://script.google.com/macros/s/AKfycbx-4E3CUaSb_d91iCM_CLWRztuySobt1ny7VAPMULjjwjpiT8BzJ4iiIC8Nq4kpA71WBA/exec";
+  
+  const response = await fetch(scriptURL, {
+    method: 'POST',
+    mode: 'no-cors', // Important for Google Apps Script
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      ...formData,
+      token: "caid_inquiry_contact_form_website_detail-2025", // <-- REQUIRED
+      source: "website"
+    })
+  });
+
+  // Call success handler (no response body with no-cors)
+  onSubmitSuccess({ status: 'ok' });
+
+  // Reset form
+  setFormData({
+    name: '',
+    email: '',
+    company: '',
+    message: '',
+    inquiry_type: 'funding'
+  });
+} catch (error) {
+  onSubmitError(error);
+} finally {
+  setIsSubmitting(false);
+}
+
   };
 
   return (
