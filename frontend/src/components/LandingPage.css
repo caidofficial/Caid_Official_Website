@@ -466,6 +466,66 @@
   color: #FFA500;
 }
 
+/* Solutions Section */
+
+#solutions {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  color: #EAEAEA;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#solutions h2 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: #00FFFF;
+}
+
+#solutions p {
+  text-align: center;
+  font-weight: 500;
+  color: #B0B0B0;
+  margin-bottom: 32px;
+}
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.solution-card {
+  background: rgba(234, 234, 234, 0.03);
+  border: 1px solid rgba(234, 234, 234, 0.1);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 0 12px #00FFFF33;
+  transition: box-shadow 0.3s ease;
+}
+
+.solution-card:hover {
+  box-shadow: 0 0 20px #00FFFFAA;
+}
+
+.solution-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #EAEAEA;
+  font-weight: 600;
+}
+
+.solution-card p {
+  color: #B0B0B0;
+  font-size: 15px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+
+
 /* Team Section */
 .team {
   padding: 120px 0;

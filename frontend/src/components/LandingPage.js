@@ -6,7 +6,7 @@ import './LandingPage.css';
 const LandingPage = ({ onEnterTerminal }) => {
   const [companyData, setCompanyData] = useState(null);
   const [roadmapData, setRoadmapData] = useState(null);
-  const [solutionsData, setSolutionsData] = useState(null);
+  const [solutionsData, setSolutionsData] = useState(null);               
   const [teamData, setTeamData] = useState(null);
   const [loading, setLoading] = useState(true);
 
@@ -51,6 +51,7 @@ const LandingPage = ({ onEnterTerminal }) => {
       </div>
     );
   }
+
 
   return (
     <div className="landing-page">
